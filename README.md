@@ -1,5 +1,5 @@
-<h1 align="center">Hi 👋, Aspiring Data Scientist 🌟</h1>
-<h3 align="center">Deep Learning, Machine Learning, and Algorithms</h3>
+<h1 align="center">Hi 👋, Data/ML Engineer | Applied Multi-Objective Optimization 🌟</h1>
+<h3 align="center">Evolutionary Optimization · Machine Learning · LLMs · Data Science</h3>
 
 - 📫 How to reach me **javier.ramirez@cicese.edu.mx**
 
